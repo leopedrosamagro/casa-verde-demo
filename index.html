@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa Verde — Café & Plants</title>
+<meta name="description" content="Casa Verde is a neighborhood café and plant shop. Coffee, calm, and a jungle of green. Demo website — fictional brand, built as a portfolio sample.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="logo">🌿 Casa Verde</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#plants">Plants</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn-small" href="#visit">Order ahead</a>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Café &amp; Plant Shop — Demo Brand</p>
+    <h1>Coffee, calm,<br>and a little jungle.</h1>
+    <p class="lead">Casa Verde is where your morning espresso meets 200 houseplants. Sit, sip, and take a green friend home.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#menu">See the menu</a>
+      <a class="btn btn-ghost" href="#plants">Shop plants</a>
+    </div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <!-- photo slot: hero image of café interior with plants -->
+    <div class="photo-slot">Photo slot — café interior</div>
+  </div>
+</section>
+
+<section id="about" class="section reveal">
+  <h2>A café that breathes</h2>
+  <p>We opened Casa Verde with a simple idea: a café should feel like a garden after rain. Every table sits next to something alive, every cup is brewed slow, and every plant on the shelves can move into your home.</p>
+</section>
+
+<section id="menu" class="section reveal">
+  <h2>House favorites</h2>
+  <div class="cards">
+    <article class="card">
+      <div class="photo-slot small">Photo slot — espresso</div>
+      <h3>Slow Espresso Bar</h3>
+      <p>Single-origin beans, pulled with patience. Try the Verde Blend — chocolate, citrus, zero rush.</p>
+    </article>
+    <article class="card">
+      <div class="photo-slot small">Photo slot — brunch plate</div>
+      <h3>Garden Brunch</h3>
+      <p>Sourdough, whipped ricotta, herbs from our own wall garden. Weekends until 2 pm.</p>
+    </article>
+    <article class="card">
+      <div class="photo-slot small">Photo slot — matcha</div>
+      <h3>Matcha &amp; Botanicals</h3>
+      <p>Ceremonial matcha and house infusions with mint, lemongrass and basil from the shop.</p>
+    </article>
+  </div>
+</section>
+
+<section id="plants" class="section reveal">
+  <h2>Take a plant home</h2>
+  <div class="cards">
+    <article class="card">
+      <div class="photo-slot small">Photo slot — monstera</div>
+      <h3>Beginner Greens</h3>
+      <p>Monstera, pothos and snake plants that forgive busy humans. Care card included.</p>
+    </article>
+    <article class="card">
+      <div class="photo-slot small">Photo slot — workshop</div>
+      <h3>Saturday Workshops</h3>
+      <p>Repotting, propagation and terrarium basics — coffee included, obviously.</p>
+    </article>
+    <article class="card">
+      <div class="photo-slot small">Photo slot — plant shelf</div>
+      <h3>Plant Sitting</h3>
+      <p>Traveling? Leave your plants with us and pick them up happier than you left them.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section quote reveal">
+  <blockquote>“The only café where I came for a coffee and left with a monstera named Greg.”</blockquote>
+  <p class="quote-by">— Marina, regular since day one (fictional testimonial, demo only)</p>
+</section>
+
+<section id="visit" class="section reveal">
+  <h2>Visit us</h2>
+  <p class="lead">123 Demo Street, Green District · Tue–Sun, 8 am – 8 pm</p>
+  <form class="contact" onsubmit="return false;">
+    <label>Your name <input type="text" name="name" placeholder="Jane Green" required></label>
+    <label>Email <input type="email" name="email" placeholder="jane@example.com" required></label>
+    <label>Message <textarea name="message" rows="4" placeholder="Booking a table, a workshop, a wedding among the ferns…"></textarea></label>
+    <button class="btn" type="submit">Send message</button>
+    <p class="demo-note">Demo form — this sample site does not send messages.</p>
+  </form>
+</section>
+
+<footer>
+  <p>🌿 Casa Verde — Café &amp; Plants · Fictional demo brand · Website sample by Leo Pedrosa Design</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
